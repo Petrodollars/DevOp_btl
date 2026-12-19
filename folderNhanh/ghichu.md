@@ -1,1 +1,1 @@
-day la phan cua nhanh feature
+cd..day la phan cua nhanh feature
